@@ -46,19 +46,7 @@ src/screens/ListaScreen.js      listagem, pesquisa e filtro
 src/screens/DetalhesScreen.js   detalhes do pokémon
 ```
 
-## Como rodar
 
-Precisa do [Node.js](https://nodejs.org/) instalado.
-
-```
-git clone https://github.com/emilly-tech/pokedex
-cd pokedex
-npm install
-npx expo start
-```
-
-Depois é só ler o QR Code com o app **Expo Go** no celular (celular e computador na mesma rede Wi-Fi).
-Também dá para apertar `a` para abrir no emulador Android ou `w` para abrir no navegador.
 
 ## Tecnologias
 
